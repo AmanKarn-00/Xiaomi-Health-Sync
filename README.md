@@ -63,8 +63,4 @@ npx expo start
 
 XiaomiHealthSync is a component of **Project Proton**, developed for **Eco-thon 26** — an initiative focused on building sustainable, data-driven health and environmental monitoring solutions.
 
----
 
-## License
-
-MIT
