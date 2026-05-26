@@ -50,3 +50,21 @@ npm install
 
 ### 3. Add Firebase config
 Create a `.env` file in the root directory:
+
+
+### 4. Run the app
+```bash
+npx expo start
+```
+
+---
+
+## Project Proton
+
+XiaomiHealthSync is a component of **Project Proton**, developed for **Eco-thon 26** — an initiative focused on building sustainable, data-driven health and environmental monitoring solutions.
+
+---
+
+## License
+
+MIT
