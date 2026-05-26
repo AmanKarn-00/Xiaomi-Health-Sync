@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "496472685053",
+    "project_id": "proton-esp32",
+    "storage_bucket": "proton-esp32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496472685053:android:82626c2449b565e4bec194",
+        "android_client_info": {
+          "package_name": "com.xiaomihealthsync"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "496472685053-ittjm2uv3mq9q9s7su51om4p7gdsablu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5UcdRo7Ix-pKQmPeh0m_oUED-ORM9-mY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "496472685053-ittjm2uv3mq9q9s7su51om4p7gdsablu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
